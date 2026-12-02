@@ -137,9 +137,7 @@ private fun SettingsScreen(
     onConfirm: () -> Unit,
 ) {
     when (state) {
-        SettingsUiState.Loading -> {
-            Unit
-        }
+        SettingsUiState.Loading -> {}
         is SettingsUiState.Ready -> {
             ReadySettings(
                 state = state,
