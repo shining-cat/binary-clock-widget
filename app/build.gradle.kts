@@ -20,8 +20,8 @@ android {
         applicationId = "fr.shiningcat.binclockwidget"
         minSdk = 26
         targetSdk = 37
-        versionCode = 8
-        versionName = "1.1.2"
+        versionCode = 9
+        versionName = "1.1.3"
     }
 
     // Strip AGP's "Dependency metadata" blob from the APK signing block. F-Droid's scanner rejects
