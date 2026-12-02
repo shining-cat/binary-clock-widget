@@ -1,22 +1,22 @@
 [versions]
 # Build tooling
-agp = "9.5.0"
+agp = "9.5.3"
 kotlin = "2.4.21"
 
 # Static analysis / quality
 ktlintGradlePlugin = "14.2.0"
-spotless = "8.10.4"
+spotless = "8.12.0"
 kover = "0.9.11"
 dependencyUpdatePlugin = "0.67.0"
 
-# AndroidX / Compose (pinned to the SDK-37 train; compileSdk is 37)
-composeBom = "2026.09.00"
+# AndroidX / Compose (pinned to the SDK-37 train; compileSdk is 37.1)
+composeBom = "2026.11.01"
 activityCompose = "1.13.0"
 glance = "1.2.0"
 datastore = "1.3.0"
 work = "2.12.0"
 material = "1.14.0"
-lifecycleViewmodel = "2.11.0"
+lifecycleViewmodel = "2.11.1"
 
 # DI
 koin = "4.2.2"
@@ -24,14 +24,14 @@ koin = "4.2.2"
 # Networking / serialization
 retrofit = "3.0.0"
 okhttp = "5.5.1"
-serializationJson = "1.12.0"
+serializationJson = "1.13.0"
 
 # Coroutines
 coroutines = "1.11.0"
 
 # Testing
 jupiter = "6.1.3"
-mockk = "1.14.11"
+mockk = "1.14.13"
 coroutinesTest = "1.11.0"
 
 [libraries]

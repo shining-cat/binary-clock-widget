@@ -213,10 +213,10 @@ keyless Open-Meteo API or your own self-hosted server.
 ./gradlew :app:assembleDebug
 ```
 
-Requirements: JDK 21, Android SDK with platform 37 installed.
+Requirements: JDK 21, Android SDK with platform 37.1 installed.
 
 - **minSdk** 26
-- **compileSdk / targetSdk** 37
+- **compileSdk** 37.1 / **targetSdk** 37
 
 ## License
 

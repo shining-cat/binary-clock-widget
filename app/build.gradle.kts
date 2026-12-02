@@ -14,6 +14,7 @@ plugins {
 android {
     namespace = "fr.shiningcat.binclockwidget"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "fr.shiningcat.binclockwidget"
