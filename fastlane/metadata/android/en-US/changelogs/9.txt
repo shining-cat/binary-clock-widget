@@ -1,0 +1,3 @@
+Version 1.1.3
+
+- Maintenance: updated dependencies and Kotlin, with compatibility adjustments for newer Compose APIs.
